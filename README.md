@@ -5,7 +5,7 @@
 
 ```text
 🔭 I’m a Feature CEO of Tes-Market Multi-Vendor Market Company
-🌱 I’m currently developing the Tes-Market Project
+🌱 I’m currently developing the Tes-Market Project (Django + React/TypeScript)
 📫 How to reach me: +256706137477
 ✍️ Email me: tesfix2017@gmail.com
 ```
@@ -40,5 +40,39 @@
 </p>
 
 <p align="left">
-  <img src="assets/streak.svg" alt="Repository Snapshot" />
+  <img src="assets/streak.svg" alt="Repository and Engineering Snapshot" />
 </p>
+
+### 🚀 Highlighted Owned Repositories
+| Repository | Primary Lang | Visibility | Stars | Notes |
+| :--- | :--- | :---: | :---: | :--- |
+| `Final_Tes_Market` | TypeScript | Public | 0 | Multi-vendor marketplace (5.59 MB code bytes) |
+| `Tes_Market` | TypeScript | Public | 0 | Marketplace codebase (2.46 MB code bytes) |
+| `Book-Cafe` | Python | Public | 1 | Web/Python project |
+| `Tesfay-Teshome.github.io` | Python | Public | 1 | Profile / GitHub Pages site |
+| `alx-higher_level_programming` | Python | Public | 2 | ALX Python & systems coursework |
+| `alx-low_level_programming` | C | Public | 2 | ALX C & low-level coursework |
+
+### 📋 Full Language Breakdown (All 46 Owned Repos — 10,867,959 Bytes)
+| Language | Bytes | Share | Primary Repos |
+| :--- | ---: | ---: | :---: |
+| TypeScript | 4,859,505 | 44.71% | 4 |
+| Python | 3,881,214 | 35.71% | 14 |
+| JavaScript | 753,019 | 6.93% | 2 |
+| CSS | 497,816 | 4.58% | 1 |
+| HTML | 485,389 | 4.47% | 12 |
+| C | 311,982 | 2.87% | 6 |
+| Shell | 54,086 | 0.50% | 3 |
+| PowerShell | 13,833 | 0.13% | 0 |
+| Puppet | 4,788 | 0.04% | 0 |
+| Brainfuck | 2,572 | 0.02% | 0 |
+| Mako | 1,482 | 0.01% | 0 |
+| MATLAB | 655 | 0.01% | 0 |
+| Ruby | 509 | 0.00% | 0 |
+| M | 408 | 0.00% | 0 |
+| Makefile | 358 | 0.00% | 0 |
+| Assembly | 202 | 0.00% | 0 |
+| Forth | 89 | 0.00% | 0 |
+| Procfile | 52 | 0.00% | 0 |
+
+> **Scope note:** Computed strictly from `Tesfay-Teshome`'s 46 owned repositories (40 public, 6 private; 4 repos had no primary language tag and 3 were empty). Starred repositories are excluded.
