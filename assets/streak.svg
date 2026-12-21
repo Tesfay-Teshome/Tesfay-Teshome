@@ -1,12 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="460" height="132" viewBox="0 0 460 132">
-  <rect width="460" height="132" rx="8" fill="#141321"/>
-  <text x="22" y="32" fill="#ff4081" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600">Repository Snapshot</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="184" viewBox="0 0 460 184">
+  <rect width="460" height="184" rx="8" fill="#141321"/>
+  <text x="22" y="32" fill="#ff4081" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600">Repository &amp; Engineering Snapshot</text>
   <g font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#e6e6f0">
-    <text x="22" y="62">🔥  Top Repo (Bytes):</text>
-    <text x="215" y="62" fill="#ff79c6" font-weight="700">Final_Tes_Market</text>
-    <text x="22" y="88">📈  Total Analyzed Bytes:</text>
-    <text x="215" y="88" fill="#ff79c6" font-weight="700">10,867,959</text>
-    <text x="22" y="114">⏳  Account Since:</text>
-    <text x="215" y="114" fill="#ff79c6" font-weight="700">Apr 2021</text>
+    <text x="22" y="62">🔥  Flagship Repo:</text>
+    <text x="215" y="62" fill="#ff79c6" font-weight="700">Final_Tes_Market (5.59 MB)</text>
+    <text x="22" y="88">📦  Marketplace Stack:</text>
+    <text x="215" y="88" fill="#ff79c6" font-weight="700">Tes_Market + ERP + v2</text>
+    <text x="22" y="114">🛠️  Systems &amp; ALX:</text>
+    <text x="215" y="114" fill="#ff79c6" font-weight="700">C, Shell, Python, DevOps</text>
+    <text x="22" y="140">📈  Total Analyzed Bytes:</text>
+    <text x="215" y="140" fill="#ff79c6" font-weight="700">10,867,959</text>
+    <text x="22" y="166">⏳  Account Since:</text>
+    <text x="215" y="166" fill="#ff79c6" font-weight="700">Apr 2021 (master branch)</text>
   </g>
 </svg>
