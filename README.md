@@ -34,41 +34,11 @@
   <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
 </p>
 
-### 📊 All-Repos Language Usage (`Tesfay-Teshome` only — 46 repos, 10.87 MB)
+<p align="left">
+  <img src="assets/stats.svg" alt="Tesfay Teshome GitHub Stats" />
+  <img src="assets/top-langs.svg" alt="Most Used Languages" />
+</p>
 
-- **TypeScript:** `█████████░` **44.71%** (4,859,505 bytes)
-- **Python:** `███████░░░` **35.71%** (3,881,214 bytes)
-- **JavaScript:** `██░░░░░░░░` **6.93%** (753,019 bytes)
-- **CSS:** `█░░░░░░░░░` **4.58%** (497,816 bytes)
-- **HTML:** `█░░░░░░░░░` **4.47%** (485,389 bytes)
-- **C:** `█░░░░░░░░░` **2.87%** (311,982 bytes)
-- **Shell:** `░░░░░░░░░░` **0.50%** (54,086 bytes)
-- **Other (PowerShell, Puppet, Brainfuck, Mako, MATLAB, Ruby, M, Makefile, Assembly, Forth, Procfile):** **0.22%** (24,148 bytes)
-
-| Language | Bytes | Share |
-| :--- | ---: | ---: |
-| TypeScript | 4,859,505 | 44.71% |
-| Python | 3,881,214 | 35.71% |
-| JavaScript | 753,019 | 6.93% |
-| CSS | 497,816 | 4.58% |
-| HTML | 485,389 | 4.47% |
-| C | 311,982 | 2.87% |
-| Shell | 54,086 | 0.50% |
-| PowerShell | 13,833 | 0.13% |
-| Puppet | 4,788 | 0.04% |
-| Brainfuck | 2,572 | 0.02% |
-| Mako | 1,482 | 0.01% |
-| MATLAB | 655 | 0.01% |
-| Ruby | 509 | 0.00% |
-| M | 408 | 0.00% |
-| Makefile | 358 | 0.00% |
-| Assembly | 202 | 0.00% |
-| Forth | 89 | 0.00% |
-| Procfile | 52 | 0.00% |
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Tesfay-Teshome&include_all_commits=true&count_private=true&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Tesfay-Teshome&layout=compact&langs_count=8&theme=radical)
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Tesfay-Teshome&theme=radical" alt="Tesfay-Teshome GitHub Streak" />
+<p align="left">
+  <img src="assets/streak.svg" alt="Repository Snapshot" />
 </p>
