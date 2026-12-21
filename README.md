@@ -7,14 +7,17 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Tesfay-Teshome&label=PROFILE%20VIEWS&color=0891b2&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/badge/PLATFORM-TES--MARKET-7c3aed?style=for-the-badge" alt="Tes-Market" />
-  <img src="https://img.shields.io/badge/OWNED%20REPOS-46%20(40%20PUB%20%2F%206%20PRIV)-0f172a?style=for-the-badge&color=22d3ee" alt="Repos" />
-  <img src="https://img.shields.io/badge/BYTES-10.87%20MB-0f172a?style=for-the-badge&color=f472b6" alt="Bytes" />
+  <img src="https://img.shields.io/badge/ALL%20REPOS-49%20(46%20OWN%20%2B%203%20EXT)-0f172a?style=for-the-badge&color=22d3ee" alt="All Repos" />
+  <img src="https://img.shields.io/badge/OVERALL%20BYTES-11.37%20MB-0f172a?style=for-the-badge&color=f472b6" alt="Overall Bytes" />
+  <img src="https://img.shields.io/badge/LANGUAGES-18-7c3aed?style=for-the-badge" alt="Languages" />
 </p>
 
-| Identity | Active Build | Direct Comms | Stack Focus |
-| :--- | :--- | :--- | :--- |
-| **Feature CEO** · Tes-Market Multi-Vendor Company | **Tes-Market** (Django + React/TS) | `+256706137477` · `tesfix2017@gmail.com` | TypeScript · Python · PostgreSQL · Linux |
+```text
+🔭 Detail-oriented Computer Engineer · VMware ESXi & Full-Stack Systems
+🌱 Overall repository telemetry across owned & external linked accounts
+📫 Reach me: +256706137477
+✍️ Email: tesfix2017@gmail.com
+```
 
 <h3 align="left">⚡ Stack Matrix</h3>
 <p align="left">
@@ -35,39 +38,14 @@
   <img align="right" alt="Coding" width="210" src="https://c.tenor.com/qJ5evVs-_uUAAAAC/coding.gif">
 </p>
 
-### 🛰️ Telemetry Charts (`Tesfay-Teshome` Only · 46 Repos · 10,867,959 Bytes)
+### 🛰️ Overall Contribution & Language Charts (49 Repos · 11,369,139 Bytes)
 
 <p align="center">
-  <img src="assets/language-donut.svg" width="49%" alt="Language Donut Telemetry" />
-  <img src="assets/repo-matrix.svg" width="49%" alt="Repository Matrix Telemetry" />
+  <img src="assets/language-donut.svg" width="49%" alt="All-Repo Language Donut Telemetry" />
+  <img src="assets/repo-matrix.svg" width="49%" alt="Scope Matrix Telemetry" />
 </p>
 
 <p align="center">
-  <img src="assets/stats.svg" width="49%" alt="GitHub Stats HUD" />
-  <img src="assets/streak.svg" width="49%" alt="Repository Snapshot HUD" />
+  <img src="assets/stats.svg" width="49%" alt="Overall GitHub Stats HUD" />
+  <img src="assets/streak.svg" width="49%" alt="Contribution Footprint HUD" />
 </p>
-
-### 🧩 Flagship Systems
-
-| Repository | Primary | Stars | Footprint | Domain |
-| :--- | :---: | :---: | :---: | :--- |
-| `Final_Tes_Market` | TypeScript | 0 | 5.59 MB | Multi-vendor commerce platform |
-| `Tes_Market` | TypeScript | 0 | 2.46 MB | Core marketplace architecture |
-| `Book-Cafe` | Python | 1 | 97.9 KB | Web & backend application |
-| `Tesfay-Teshome.github.io` | Python | 1 | 90.0 KB | Profile & Pages deployment |
-| `alx-higher_level_programming` | Python | 2 | 173.4 KB | Distributed & OOP systems |
-| `alx-low_level_programming` | C | 2 | 130.9 KB | Low-level & memory engineering |
-
-### 📡 Full Byte Ledger (18 Languages · No External Accounts)
-
-| Rank | Language | Bytes | Share | Primary Repos | Rank | Language | Bytes | Share | Primary Repos |
-| :---: | :--- | ---: | ---: | :---: | :---: | :--- | ---: | ---: | :---: |
-| 1 | TypeScript | 4,859,505 | 44.71% | 4 | 10 | Brainfuck | 2,572 | 0.02% | 0 |
-| 2 | Python | 3,881,214 | 35.71% | 14 | 11 | Mako | 1,482 | 0.01% | 0 |
-| 3 | JavaScript | 753,019 | 6.93% | 2 | 12 | MATLAB | 655 | 0.01% | 0 |
-| 4 | CSS | 497,816 | 4.58% | 1 | 13 | Ruby | 509 | 0.00% | 0 |
-| 5 | HTML | 485,389 | 4.47% | 12 | 14 | M | 408 | 0.00% | 0 |
-| 6 | C | 311,982 | 2.87% | 6 | 15 | Makefile | 358 | 0.00% | 0 |
-| 7 | Shell | 54,086 | 0.50% | 3 | 16 | Assembly | 202 | 0.00% | 0 |
-| 8 | PowerShell | 13,833 | 0.13% | 0 | 17 | Forth | 89 | 0.00% | 0 |
-| 9 | Puppet | 4,788 | 0.04% | 0 | 18 | Procfile | 52 | 0.00% | 0 |
