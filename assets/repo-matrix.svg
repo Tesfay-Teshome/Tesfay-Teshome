@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="288" viewBox="0 0 460 288">
+  <defs>
+    <linearGradient id="bgMat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#11192d"/>
+    </linearGradient>
+    <linearGradient id="matBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="460" height="288" rx="14" fill="url(#bgMat)" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="0" y="0" width="460" height="3" rx="1.5" fill="url(#matBar)"/>
+  <text x="20" y="28" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="0.5">SCOPE MATRIX // OWNED + EXTERNAL</text>
+  <text x="20" y="52" fill="#94a3b8" font-family="Consolas,monospace" font-size="10.5">46 OWNED (10.87 MB) · 3 EXTERNAL (501 KB)</text>
+  <rect x="20" y="60" width="413" height="9" rx="4.5" fill="#22d3ee"/>
+  <rect x="433" y="60" width="27" height="9" rx="4.5" fill="#f472b6"/>
+  <g font-family="Consolas,monospace" font-size="11" fill="#e2e8f0">
+    <text x="20" y="96">Owned Pub (40)</text><rect x="148" y="86" width="225" height="11" rx="5.5" fill="#152035"/><rect x="148" y="86" width="184" height="11" rx="5.5" fill="#22d3ee"/><text x="440" y="96" text-anchor="end">81.6%</text>
+    <text x="20" y="121">Owned Prv (6)</text><rect x="148" y="111" width="225" height="11" rx="5.5" fill="#152035"/><rect x="148" y="111" width="28" height="11" rx="5.5" fill="#a855f7"/><text x="440" y="121" text-anchor="end">12.2%</text>
+    <text x="20" y="146">BOSTONE069 (1)</text><rect x="148" y="136" width="225" height="11" rx="5.5" fill="#152035"/><rect x="148" y="136" width="50" height="11" rx="5.5" fill="#facc15"/><text x="440" y="146" text-anchor="end">255 KB</text>
+    <text x="20" y="171">eleccrazy (1)</text><rect x="148" y="161" width="225" height="11" rx="5.5" fill="#152035"/><rect x="148" y="161" width="27" height="11" rx="5.5" fill="#fb7185"/><text x="440" y="171" text-anchor="end">134 KB</text>
+    <text x="20" y="196">helinaabye (1)</text><rect x="148" y="186" width="225" height="11" rx="5.5" fill="#152035"/><rect x="148" y="186" width="22" height="11" rx="5.5" fill="#34d399"/><text x="440" y="196" text-anchor="end">112 KB</text>
+    <text x="20" y="221">Languages (18)</text><rect x="148" y="211" width="225" height="11" rx="5.5" fill="#152035"/><rect x="148" y="211" width="225" height="11" rx="5.5" fill="#38bdf8"/><text x="440" y="221" text-anchor="end">100%</text>
+  </g>
+  <line x1="20" y1="239" x2="440" y2="239" stroke="#1e293b" stroke-width="1"/>
+  <text x="20" y="261" fill="#38bdf8" font-family="Consolas,monospace" font-size="10.5">EXT: AirBnB_clone_v4 · article35 · AirBnB_clone_v2</text>
+  <text x="20" y="277" fill="#94a3b8" font-family="Consolas,monospace" font-size="10">Combined byte telemetry across owned &amp; linked repos</text>
+</svg>
