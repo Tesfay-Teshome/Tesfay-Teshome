@@ -1,16 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="460" height="190" viewBox="0 0 460 190">
-  <rect width="460" height="190" rx="8" fill="#141321"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="226" viewBox="0 0 460 226">
+  <rect width="460" height="226" rx="8" fill="#141321"/>
   <text x="22" y="34" fill="#ff4081" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600">Tesfay Teshome's GitHub Stats</text>
   <g font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#e6e6f0">
     <text x="22" y="68">☆  Total Stars Earned:</text>
-    <text x="225" y="68" fill="#ff79c6" font-weight="700">22</text>
+    <text x="228" y="68" fill="#ff79c6" font-weight="700">22</text>
     <text x="22" y="94">◷  Owned Repositories:</text>
-    <text x="225" y="94" fill="#ff79c6" font-weight="700">46 (40 pub / 6 priv)</text>
+    <text x="228" y="94" fill="#ff79c6" font-weight="700">46 (40 pub / 6 priv)</text>
     <text x="22" y="120">⇅  Total Code Volume:</text>
-    <text x="225" y="120" fill="#ff79c6" font-weight="700">10.87 MB</text>
+    <text x="228" y="120" fill="#ff79c6" font-weight="700">10.87 MB (10,867,959 B)</text>
     <text x="22" y="146">ⓘ  Followers / Following:</text>
-    <text x="225" y="146" fill="#ff79c6" font-weight="700">7 / 1</text>
-    <text x="22" y="172">❐  Languages Tracked:</text>
-    <text x="225" y="172" fill="#ff79c6" font-weight="700">18 (all owned repos)</text>
+    <text x="228" y="146" fill="#ff79c6" font-weight="700">7 / 1</text>
+    <text x="22" y="172">❐  Languages Detected:</text>
+    <text x="228" y="172" fill="#ff79c6" font-weight="700">18 across all owned repos</text>
+    <text x="22" y="198">★  Starred Repos Tracked:</text>
+    <text x="228" y="198" fill="#ff79c6" font-weight="700">20 (excluded from stats)</text>
   </g>
 </svg>
