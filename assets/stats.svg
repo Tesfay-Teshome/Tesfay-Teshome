@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="460" height="226" viewBox="0 0 460 226">
-  <rect width="460" height="226" rx="14" fill="#141321" stroke="#2a293d" stroke-width="1.2"/>
-  <text x="22" y="34" fill="#ff4081" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600">Tesfay Teshome's Overall Stats</text>
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#e6e6f0">
-    <text x="22" y="68">☆  Total Stars Earned:</text>
-    <text x="228" y="68" fill="#ff79c6" font-weight="700">22</text>
-    <text x="22" y="94">◷  Repositories Tracked:</text>
-    <text x="228" y="94" fill="#ff79c6" font-weight="700">49 (46 own + 3 ext)</text>
-    <text x="22" y="120">⇅  Combined Code Volume:</text>
-    <text x="228" y="120" fill="#ff79c6" font-weight="700">11.37 MB (11,369,139 B)</text>
-    <text x="22" y="146">ⓘ  Followers / Following:</text>
-    <text x="228" y="146" fill="#ff79c6" font-weight="700">7 / 1</text>
-    <text x="22" y="172">❐  Languages Detected:</text>
-    <text x="228" y="172" fill="#ff79c6" font-weight="700">18 across all repos</text>
-    <text x="22" y="198">🌐  External Accounts:</text>
-    <text x="228" y="198" fill="#ff79c6" font-weight="700">3 linked repositories</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="628" height="280" viewBox="0 0 628 280">
+  <rect width="628" height="280" rx="16" fill="#141321" stroke="#2a293d" stroke-width="1.5"/>
+  <text x="28" y="46" fill="#ff4081" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">Tesfay Teshome's Overall Stats</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#f1f5f9">
+    <text x="28" y="90">☆  Total Stars Earned:</text>
+    <text x="305" y="90" fill="#ff79c6" font-weight="700">22</text>
+    <text x="28" y="124">◷  Repositories Tracked:</text>
+    <text x="305" y="124" fill="#ff79c6" font-weight="700">49 (46 own + 3 ext)</text>
+    <text x="28" y="158">⇅  Combined Code Volume:</text>
+    <text x="305" y="158" fill="#ff79c6" font-weight="700">11.37 MB (11,369,139 B)</text>
+    <text x="28" y="192">ⓘ  Followers / Following:</text>
+    <text x="305" y="192" fill="#ff79c6" font-weight="700">7 / 1</text>
+    <text x="28" y="226">❐  Languages Detected:</text>
+    <text x="305" y="226" fill="#ff79c6" font-weight="700">18 across all repos</text>
+    <text x="28" y="260">🌐  External Accounts:</text>
+    <text x="305" y="260" fill="#ff79c6" font-weight="700">3 linked repositories</text>
   </g>
 </svg>
